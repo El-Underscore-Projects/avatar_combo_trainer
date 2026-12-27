@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+capture_debug.log
+debug_calibration.png

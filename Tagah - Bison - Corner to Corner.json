@@ -1,0 +1,201 @@
+{
+  "version": 2,
+  "name": "P1 Captured Combo",
+  "fps": 60,
+  "player": "P1",
+  "notes": [
+    {
+      "start_frame": 0,
+      "duration": 88,
+      "lane": "L"
+    },
+    {
+      "start_frame": 0,
+      "duration": 88,
+      "lane": "D"
+    },
+    {
+      "start_frame": 0,
+      "duration": 6,
+      "lane": "A"
+    },
+    {
+      "start_frame": 14,
+      "duration": 6,
+      "lane": "A"
+    },
+    {
+      "start_frame": 27,
+      "duration": 4,
+      "lane": "B"
+    },
+    {
+      "start_frame": 43,
+      "duration": 4,
+      "lane": "C"
+    },
+    {
+      "start_frame": 88,
+      "duration": 5,
+      "lane": "R"
+    },
+    {
+      "start_frame": 89,
+      "duration": 5,
+      "lane": "B"
+    },
+    {
+      "start_frame": 114,
+      "duration": 91,
+      "lane": "R"
+    },
+    {
+      "start_frame": 115,
+      "duration": 91,
+      "lane": "U"
+    },
+    {
+      "start_frame": 115,
+      "duration": 4,
+      "lane": "S",
+      "anchor": true
+    },
+    {
+      "start_frame": 172,
+      "duration": 5,
+      "lane": "B"
+    },
+    {
+      "start_frame": 202,
+      "duration": 5,
+      "lane": "A"
+    },
+    {
+      "start_frame": 219,
+      "duration": 7,
+      "lane": "B"
+    },
+    {
+      "start_frame": 235,
+      "duration": 4,
+      "lane": "C"
+    },
+    {
+      "start_frame": 273,
+      "duration": 5,
+      "lane": "A"
+    },
+    {
+      "start_frame": 281,
+      "duration": 5,
+      "lane": "A"
+    },
+    {
+      "start_frame": 289,
+      "duration": 5,
+      "lane": "A"
+    },
+    {
+      "start_frame": 300,
+      "duration": 6,
+      "lane": "B"
+    },
+    {
+      "start_frame": 318,
+      "duration": 5,
+      "lane": "C",
+      "anchor": true
+    },
+    {
+      "start_frame": 336,
+      "duration": 14,
+      "lane": "L"
+    },
+    {
+      "start_frame": 337,
+      "duration": 9,
+      "lane": "C"
+    },
+    {
+      "start_frame": 370,
+      "duration": 16,
+      "lane": "R"
+    },
+    {
+      "start_frame": 370,
+      "duration": 18,
+      "lane": "U"
+    },
+    {
+      "start_frame": 372,
+      "duration": 4,
+      "lane": "S"
+    },
+    {
+      "start_frame": 398,
+      "duration": 4,
+      "lane": "D"
+    },
+    {
+      "start_frame": 401,
+      "duration": 5,
+      "lane": "L"
+    },
+    {
+      "start_frame": 407,
+      "duration": 6,
+      "lane": "B"
+    },
+    {
+      "start_frame": 479,
+      "duration": 5,
+      "lane": "A",
+      "anchor": true
+    },
+    {
+      "start_frame": 487,
+      "duration": 5,
+      "lane": "A"
+    },
+    {
+      "start_frame": 495,
+      "duration": 5,
+      "lane": "A"
+    },
+    {
+      "start_frame": 505,
+      "duration": 5,
+      "lane": "B"
+    },
+    {
+      "start_frame": 521,
+      "duration": 8,
+      "lane": "C"
+    },
+    {
+      "start_frame": 535,
+      "duration": 17,
+      "lane": "L"
+    },
+    {
+      "start_frame": 540,
+      "duration": 9,
+      "lane": "C"
+    },
+    {
+      "start_frame": 563,
+      "duration": 5,
+      "lane": "D"
+    },
+    {
+      "start_frame": 566,
+      "duration": 4,
+      "lane": "L"
+    },
+    {
+      "start_frame": 569,
+      "duration": 2,
+      "lane": "B"
+    }
+  ]
+}

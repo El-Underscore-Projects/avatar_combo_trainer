@@ -1,0 +1,52 @@
+{
+  "monitor_index": 2,
+  "num_rows": 13,
+  "sample_hz": 15,
+  "p1_roi": [
+    0.0,
+    0.2972,
+    0.1164,
+    0.7667
+  ],
+  "p2_roi": [
+    0.6547,
+    0.3111,
+    0.7133,
+    0.4611
+  ],
+  "pad_map": {
+    "A": {
+      "type": "btn",
+      "index": 2
+    },
+    "B": {
+      "type": "btn",
+      "index": 3
+    },
+    "C": {
+      "type": "btn",
+      "index": 5
+    },
+    "S": {
+      "type": "axis",
+      "index": 4,
+      "rest": -1.0,
+      "sign": 1
+    },
+    "STATE": {
+      "type": "btn",
+      "index": 6
+    },
+    "RESET": {
+      "type": "btn",
+      "index": 6
+    }
+  },
+  "dir_mode": "SPLIT",
+  "bg_mode": "PAD",
+  "always_on_top": true,
+  "state_hold_ms": 500,
+  "state_lead_in_frames": 45,
+  "poll_rows": 4,
+  "wait_for_input": true
+}
